@@ -1,0 +1,35 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Raw and processed large data files (tracked by DVC instead of Git)
+data/raw/*.csv
+data/raw/*.pcap
+data/raw/*.parquet
+data/raw/*.zip
+data/processed/
+*.csv.dvc.tmp
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
